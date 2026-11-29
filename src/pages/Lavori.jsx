@@ -67,6 +67,29 @@ const Lavori = () => {
           </p>
         </motion.div>
 
+        {/* Video Showcase */}
+        <motion.div
+          initial={{ opacity: 0, y: 24 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8, delay: 0.15 }}
+          className="max-w-5xl mx-auto mb-28"
+        >
+          <div className="relative rounded-[2.5rem] overflow-hidden shadow-2xl border border-slate-200/80 bg-slate-950 aspect-video">
+            <video
+              src="/lavori-showcase.mp4"
+              autoPlay
+              loop
+              muted
+              playsInline
+              controls
+              preload="metadata"
+              className="w-full h-full object-cover"
+            >
+              Il tuo browser non supporta la riproduzione video.
+            </video>
+          </div>
+        </motion.div>
+
         <div className="space-y-32">
           {lavori.map((lavoro, index) => (
             <motion.div 
