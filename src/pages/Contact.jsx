@@ -84,12 +84,15 @@ const Contact = () => {
                   <Phone size={14} className="text-slate-400" />
                   <span>Contatti Diretti</span>
                 </div>
-                <a href="tel:02427289" className="text-2xl text-slate-900 hover:text-slate-600 transition-colors font-serif block mb-2">
+                <a href="tel:02427289" className="text-2xl text-slate-900 hover:text-slate-600 transition-colors font-serif block mb-1">
                   02.427289
                 </a>
-                <a href="mailto:info@studiociserani.it" className="inline-flex items-center gap-2 text-sm text-slate-600 hover:text-slate-900 transition-colors">
+                <a href="tel:+393522174766" className="text-lg text-slate-700 hover:text-slate-900 transition-colors font-serif block mb-3">
+                  352 217 4766
+                </a>
+                <a href="mailto:info@studioresmile.it" className="inline-flex items-center gap-2 text-sm text-slate-600 hover:text-slate-900 transition-colors">
                   <Mail size={14} className="text-slate-400 shrink-0" />
-                  <span className="border-b border-slate-200 hover:border-slate-500 pb-0.5">info@studiociserani.it</span>
+                  <span className="border-b border-slate-200 hover:border-slate-500 pb-0.5">info@studioresmile.it</span>
                 </a>
               </div>
             </div>

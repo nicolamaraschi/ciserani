@@ -2,7 +2,7 @@ import { motion } from 'framer-motion';
 
 const WhatsAppButton = () => {
   // Numero di telefono fisso o mobile per WhatsApp Business
-  const phoneNumber = "3902427289"; 
+  const phoneNumber = "393522174766"; 
   const message = "Salve, vorrei avere maggiori informazioni.";
   const waLink = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
 

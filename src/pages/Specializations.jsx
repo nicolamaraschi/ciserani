@@ -73,13 +73,31 @@ const Specializations = () => {
 
   return (
     <div className="pt-32 pb-24 bg-white">
-      <section className="max-w-7xl mx-auto px-6 mb-24">
+      <section className="max-w-7xl mx-auto px-6 mb-16">
         <div className="max-w-3xl">
           <span className="text-xs font-bold uppercase tracking-[0.4em] text-slate-400 mb-6 block">I Nostri Servizi</span>
           <h1 className="text-5xl font-serif text-slate-900 mb-8">Specializzazioni <span className="italic text-slate-400">Cliniche</span></h1>
           <p className="text-xl text-slate-500 leading-relaxed">
             La prevenzione è la base della medicina moderna e l’odontoiatria non fa eccezione. Nel nostro studio applichiamo le tecnologie più avanzate per garantirti il miglior risultato possibile.
           </p>
+        </div>
+      </section>
+
+      {/* Video Showcase Specializzazioni */}
+      <section className="max-w-7xl mx-auto px-6 mb-24">
+        <div className="relative rounded-[2.5rem] overflow-hidden shadow-2xl border border-slate-200/80 bg-slate-950 aspect-video">
+          <video
+            src="/specializzazioni-showcase.mp4"
+            autoPlay
+            loop
+            muted
+            playsInline
+            controls
+            preload="metadata"
+            className="w-full h-full object-cover"
+          >
+            Il tuo browser non supporta la riproduzione video.
+          </video>
         </div>
       </section>
 

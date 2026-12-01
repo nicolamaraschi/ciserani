@@ -45,11 +45,14 @@ const Footer = () => {
             </li>
             <li className="flex items-center space-x-3">
               <Phone size={18} className="text-slate-400 shrink-0" />
-              <a href="tel:02427289" className="hover:text-slate-900 transition-colors">02.427289</a>
+              <div className="flex flex-col">
+                <a href="tel:02427289" className="hover:text-slate-900 transition-colors">02.427289</a>
+                <a href="tel:+393522174766" className="hover:text-slate-900 transition-colors">352 217 4766</a>
+              </div>
             </li>
             <li className="flex items-center space-x-3">
               <Mail size={18} className="text-slate-400 shrink-0" />
-              <a href="mailto:info@studiociserani.it" className="hover:text-slate-900 transition-colors">info@studiociserani.it</a>
+              <a href="mailto:info@studioresmile.it" className="hover:text-slate-900 transition-colors">info@studioresmile.it</a>
             </li>
           </ul>
         </div>

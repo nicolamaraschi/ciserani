@@ -154,51 +154,55 @@ const Home = () => {
         </div>
       </section>
 
-      {/* Specializations Grid */}
+      {/* Specializations Showcase */}
       <section className="py-24 bg-white">
         <div className="max-w-7xl mx-auto px-6">
-          <div className="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
-            <div className="max-w-2xl">
-              <h2 className="text-4xl font-serif text-slate-900 mb-6">Specializzazioni in evidenza</h2>
-              <p className="text-slate-500">Offriamo trattamenti all'avanguardia con un approccio conservativo e un'attenzione maniacale all'estetica naturale.</p>
-            </div>
-            <Link to="/specializzazioni" className="text-sm font-bold uppercase tracking-widest text-slate-900 flex items-center group">
-              Vedi tutte <ArrowRight size={16} className="ml-2 group-hover:translate-x-1 transition-transform" />
-            </Link>
-          </div>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+            <div className="lg:col-span-5">
+              <span className="inline-block px-4 py-1.5 rounded-full bg-slate-100 text-xs font-bold uppercase tracking-widest text-slate-600 mb-6">
+                I Nostri Servizi
+              </span>
+              <h2 className="text-4xl font-serif text-slate-900 mb-6 leading-tight">
+                Specializzazioni <span className="italic text-slate-400">in evidenza</span>
+              </h2>
+              <p className="text-slate-500 text-lg leading-relaxed mb-8">
+                Offriamo trattamenti all'avanguardia con un approccio conservativo e un'attenzione maniacale all'estetica naturale.
+              </p>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {specializations.map((spec, index) => (
-              <Link 
-                key={index}
-                to={spec.path}
-                className="group block"
-              >
-                <motion.div
-                  {...fadeIn}
-                  transition={{ delay: index * 0.1 }}
-                  className="h-full flex flex-col rounded-2xl border border-slate-100 bg-slate-50/50 hover:bg-white hover:shadow-xl hover:shadow-slate-200/50 transition-all duration-500 overflow-hidden"
-                >
-                  <div className="aspect-[4/3] w-full overflow-hidden relative">
-                    <img 
-                      src={spec.image} 
-                      alt={spec.title}
-                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
-                    />
-                    <div className="absolute top-4 left-4 w-10 h-10 bg-white/90 backdrop-blur-sm rounded-lg shadow-sm flex items-center justify-center text-slate-900 group-hover:bg-slate-900 group-hover:text-white transition-colors duration-500">
-                      <Star size={20} />
-                    </div>
-                  </div>
-                  <div className="p-8">
-                    <h3 className="text-xl font-serif text-slate-900 mb-4">{spec.title}</h3>
-                    <p className="text-sm text-slate-500 leading-relaxed mb-6">{spec.desc}</p>
-                    <div className="flex items-center text-[10px] font-bold uppercase tracking-widest text-slate-400 group-hover:text-slate-900 transition-colors">
-                      Dettagli <ArrowRight size={12} className="ml-2 opacity-0 group-hover:opacity-100 -translate-x-2 group-hover:translate-x-0 transition-all" />
-                    </div>
-                  </div>
-                </motion.div>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-8">
+                {specializations.map((spec, index) => (
+                  <Link
+                    key={index}
+                    to={spec.path}
+                    className="group flex items-center justify-between px-4 py-3 rounded-xl border border-slate-100 bg-slate-50/70 hover:bg-slate-900 hover:text-white transition-all duration-300"
+                  >
+                    <span className="text-sm font-medium text-slate-800 group-hover:text-white truncate">{spec.title}</span>
+                    <ArrowRight size={14} className="text-slate-400 group-hover:text-white shrink-0 ml-2 group-hover:translate-x-0.5 transition-transform" />
+                  </Link>
+                ))}
+              </div>
+
+              <Link to="/specializzazioni" className="text-sm font-bold uppercase tracking-widest text-slate-900 inline-flex items-center group">
+                Vedi tutte le specializzazioni <ArrowRight size={16} className="ml-2 group-hover:translate-x-1 transition-transform" />
               </Link>
-            ))}
+            </div>
+
+            <div className="lg:col-span-7">
+              <div className="relative rounded-[2rem] overflow-hidden shadow-2xl border border-slate-100 bg-slate-950 aspect-video">
+                <video
+                  src="/specializzazioni-showcase.mp4"
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+                  controls
+                  preload="metadata"
+                  className="w-full h-full object-cover"
+                >
+                  Il tuo browser non supporta la riproduzione video.
+                </video>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -266,6 +270,49 @@ const Home = () => {
             </div>
             <div className="flex-1 w-full aspect-square bg-white/5 rounded-3xl border border-white/10 overflow-hidden">
               <img src="/invisalign_promo.jpg" alt="Invisalign e Spark Ormco" className="w-full h-full object-cover opacity-80" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Team Showcase Section (Strategic trust bridge before Reviews) */}
+      <section className="py-24 bg-white relative overflow-hidden">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+            <div className="lg:col-span-5">
+              <span className="inline-block px-4 py-1.5 rounded-full bg-slate-100 text-xs font-bold uppercase tracking-widest text-slate-600 mb-6">
+                Il Nostro Team
+              </span>
+              <h2 className="text-4xl font-serif text-slate-900 mb-6 leading-tight">
+                Quattro professionisti, <span className="italic text-slate-400">un unico sorriso</span>
+              </h2>
+              <p className="text-slate-500 text-lg leading-relaxed mb-8">
+                Dalla prima accoglienza in segreteria alla precisione clinica in poltrona: un team affiatato che lavora in armonia per garantirti comfort, ascolto e risultati d'eccellenza.
+              </p>
+              <Link
+                to="/team"
+                className="inline-flex items-center text-sm font-bold uppercase tracking-widest text-slate-900 group"
+              >
+                <span>Conosci il team</span>
+                <ArrowRight size={16} className="ml-2 group-hover:translate-x-1 transition-transform" />
+              </Link>
+            </div>
+
+            <div className="lg:col-span-7">
+              <div className="relative rounded-[2rem] overflow-hidden shadow-2xl border border-slate-100 bg-slate-950 aspect-video">
+                <video
+                  src="/team-showcase.mp4"
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+                  controls
+                  preload="metadata"
+                  className="w-full h-full object-cover"
+                >
+                  Il tuo browser non supporta la riproduzione video.
+                </video>
+              </div>
             </div>
           </div>
         </div>
