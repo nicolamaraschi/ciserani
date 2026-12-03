@@ -89,6 +89,41 @@ const About = () => {
         </div>
       </section>
 
+      {/* Studio Interior Showcase */}
+      <section className="max-w-7xl mx-auto px-6 mb-32">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-12 lg:gap-20 items-center">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="md:col-span-6 order-2 md:order-1"
+          >
+            <span className="text-xs font-bold uppercase tracking-[0.4em] text-slate-400 mb-6 block">Lo Studio</span>
+            <h2 className="text-4xl font-serif text-slate-900 mb-6 leading-tight">
+              Un ambiente pensato per farti <span className="italic text-slate-400">sentire a casa</span>.
+            </h2>
+            <p className="text-slate-500 leading-relaxed text-lg mb-6">
+              Ogni dettaglio della nostra sala d'attesa in Via degli Zuccaro 5 unisce il fascino dell'architettura classica milanese al comfort moderno, per accoglierti in un clima sereno e riservato prima di ogni visita.
+            </p>
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, scale: 0.98 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            viewport={{ once: true }}
+            className="md:col-span-6 order-1 md:order-2"
+          >
+            <div className="w-full aspect-[3/4] bg-slate-50 rounded-[3rem] overflow-hidden shadow-2xl shadow-slate-200/50 group">
+              <img
+                src="/studio-sala-attesa-2.jpg"
+                alt="Sala d'attesa Re Smile Milano"
+                className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105"
+              />
+            </div>
+          </motion.div>
+        </div>
+      </section>
+
       {/* Quote */}
       <section className="bg-slate-900 text-white py-32 rounded-[3rem] mx-6 mb-12 relative overflow-hidden">
         <div className="absolute top-0 right-0 w-1/2 h-full bg-white/5 skew-x-12 translate-x-1/2"></div>
