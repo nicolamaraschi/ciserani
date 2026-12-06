@@ -134,10 +134,10 @@ const Home = () => {
             className="order-1 md:order-2 flex justify-center items-center md:flex-1"
           >
             <img
-              src="/logo-cropped.png"
+              src="/logo-3d.png"
               alt="Re Smile Logo"
-              className="h-36 sm:h-44 md:h-64 lg:h-72 w-auto object-contain"
-              style={{ filter: 'drop-shadow(0 6px 24px rgba(255, 255, 255, 0.9))' }}
+              className="h-40 sm:h-48 md:h-68 lg:h-80 w-auto object-contain"
+              style={{ filter: 'drop-shadow(0 8px 26px rgba(255, 255, 255, 0.9))' }}
             />
           </motion.div>
         </div>
