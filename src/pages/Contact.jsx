@@ -121,7 +121,7 @@ const Contact = () => {
                 </div>
                 <div className="flex flex-col">
                   <span className="text-[10px] text-[#004c97] font-bold uppercase tracking-wider">Metro Blu</span>
-                  <span className="text-slate-900 font-semibold text-sm">Tolstoj</span>
+                  <span className="text-slate-900 font-semibold text-sm">Gelsomini</span>
                   <span className="text-[11px] text-slate-400">4 min a piedi</span>
                 </div>
               </div>

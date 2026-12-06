@@ -48,7 +48,7 @@ const About = () => {
             <div>
               <h3 className="text-2xl font-serif mb-4 text-slate-900">Le Origini</h3>
               <p className="text-slate-500 leading-relaxed text-lg">
-                Era il 1979 quando è nata l'avventura di Re Smile. Il padre Paolo, dopo anni di lavoro come odontotecnico e raggiunta la laurea in medicina, ha messo a frutto la sua formazione protesica per risolvere le situazioni dentali più complesse, diventando presto un punto di riferimento nel quartiere.
+                Era il 1979 quando il padre Paolo, dopo anni di lavoro come odontotecnico e raggiunta la laurea in medicina, ha messo a frutto la sua formazione protesica per risolvere le situazioni dentali più complesse, diventando presto un punto di riferimento nel quartiere.
               </p>
             </div>
           </motion.div>
